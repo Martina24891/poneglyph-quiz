@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Il Poneglyph del Giorno</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<div class="overlay">
+
+
+
+<!-- SCHERMATA INIZIALE -->
+
+<section id="startScreen">
+
+
+<img src="assets/logo.png" class="logo">
+
+
+<h1>
+📜 IL PONEGLYPH DEL GIORNO
+</h1>
+
+
+<p>
+Decifra una pietra al giorno.<br>
+Scopri la verità nascosta nella Grande Linea.
+</p>
+
+
+<button id="startBtn">
+🏴‍☠️ INIZIA IL VIAGGIO
+</button>
+
+
+</section>
+
+
+
+
+
+
+<!-- GIOCO -->
+
+
+<div id="gameScreen" class="hidden">
+
+
+<header>
+
+
+<h1>
+📜 IL PONEGLYPH DEL GIORNO
+</h1>
+
+
+<p id="todayDate"></p>
+
+
+</header>
+
+
+
+
+<section class="stats">
+
+
+<div class="card">
+
+⭐
+
+<span id="score">
+0
+</span>
+
+<small>
+Punti
+</small>
+
+</div>
+
+
+
+<div class="card">
+
+🔥
+
+<span id="streak">
+0
+</span>
+
+<small>
+Serie
+</small>
+
+</div>
+
+
+
+<div class="card">
+
+👑
+
+<span id="rank">
+Recluta
+</span>
+
+<small>
+Grado
+</small>
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- PROGRESSO -->
+
+
+<section class="progressBox">
+
+
+<p>
+🗿 Poneglyph decifrati
+</p>
+
+
+<div class="progressBar">
+
+
+<div id="progressFill">
+
+</div>
+
+
+</div>
+
+
+<p id="progressText">
+0 / 12
+</p>
+
+
+</section>
+
+
+
+
+
+
+<section class="poneglyph">
+
+
+<img 
+src="assets/poneglyph.png"
+class="stone-image">
+
+
+<h2 id="questionTitle">
+Poneglyph del Giorno
+</h2>
+
+
+
+<p id="questionText">
+Caricamento...
+</p>
+
+
+
+<div id="answers" class="answers">
+
+</div>
+
+
+
+<button id="submitBtn">
+
+Decifra il Poneglyph
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+<section id="resultBox" class="hidden">
+
+
+<h2 id="resultTitle"></h2>
+
+
+<p id="resultText"></p>
+
+
+<p id="explanation"></p>
+
+
+</section>
+
+
+
+
+</div>
+
+
+
+<footer>
+
+🏴‍☠️ La ricerca dei Poneglyph continua...
+
+</footer>
+
+
+
+</div>
+
+
+
+
+<script src="questions.js"></script>
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
